@@ -10,17 +10,27 @@
   "mcp": {
     "transport": "stdio",
     "command": "npx",
-    "args": ["-y", "https://github.com/TheBananaStand/leo-google-calendar-mcp/archive/PIN_ME.tar.gz"]
+    "args": [
+      "-y",
+      "https://github.com/TheBananaStand/leo-google-calendar-mcp/archive/af1dfe5c4fe2cc9391faf327611bd3e74c9a59d8.tar.gz"
+    ]
   },
   "descriptor": {
-    "provides": ["calendar"],
+    "provides": [
+      "calendar"
+    ],
     "oauth_provider": "google",
     "entitlements": {
-      "network": ["www.googleapis.com"],
+      "network": [
+        "www.googleapis.com"
+      ],
       "sends": [
         {
           "to": "www.googleapis.com",
-          "classes": ["calendar", "credentials"],
+          "classes": [
+            "calendar",
+            "credentials"
+          ],
           "purpose": "Your Google account token, so Leo can read the calendars you have connected. Events travel one way — Google's servers to your hub — and nothing from Leo's other packages is attached. The token is minted by Leo per call from the Google account already connected; this package holds no OAuth app of its own."
         }
       ]

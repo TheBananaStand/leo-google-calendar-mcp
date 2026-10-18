@@ -1,4 +1,4 @@
-# leo-google-calendar-mcp
+# leo-google-calendar
 
 Google Calendar as a Leo **calendar provider**, over MCP. Fills the `calendar`
 provider role; Leo's own calendar screen, agenda and search read what it syncs.

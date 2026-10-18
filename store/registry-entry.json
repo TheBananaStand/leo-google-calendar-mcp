@@ -5,14 +5,14 @@
   "icon": "calendar",
   "version": "1.0.0",
   "author": "TheBananaStand",
-  "homepage": "https://github.com/TheBananaStand/leo-google-calendar-mcp",
+  "homepage": "https://github.com/TheBananaStand/leo-google-calendar",
   "category": "package",
   "mcp": {
     "transport": "stdio",
     "command": "npx",
     "args": [
       "-y",
-      "https://github.com/TheBananaStand/leo-google-calendar-mcp/archive/af1dfe5c4fe2cc9391faf327611bd3e74c9a59d8.tar.gz"
+      "https://github.com/TheBananaStand/leo-google-calendar/archive/af1dfe5c4fe2cc9391faf327611bd3e74c9a59d8.tar.gz"
     ]
   },
   "descriptor": {

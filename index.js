@@ -208,7 +208,7 @@ export function missingRequired(name, args) {
 }
 
 const server = new Server(
-  { name: "leo-google-calendar-mcp", version: "1.0.0" },
+  { name: "leo-google-calendar", version: "1.0.0" },
   { capabilities: { tools: {} } },
 );
 

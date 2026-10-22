@@ -9,7 +9,9 @@
   "main": "index.js",
   "files": [
     "index.js",
-    "README.md"
+    "README.md",
+    "icon.svg",
+    "icon.png"
   ],
   "scripts": {
     "test": "node test.js"

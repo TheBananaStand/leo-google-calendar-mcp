@@ -40,6 +40,15 @@ row on a real calendar, on the wrong days.
 - **Absent optionals stay absent.** The hub takes `Option<&str>`; `Some("")`
   would overwrite a description the user had with an empty one.
 
+## App icon
+
+`icon.svg` is the source (1024×1024, full-bleed — consumers round the corners),
+`icon.png` the rendered copy. It sits at the repo root because that is where the
+hub's own install path looks for a package's artwork (`icon.png` / `icon.svg`).
+The store catalog carries only a glyph name (`"icon": "calendar"`), so a hub
+that installed this from the store shows the artwork once it is uploaded under
+Settings → Google Calendar → App Icon.
+
 ## Development
 
 ```bash
